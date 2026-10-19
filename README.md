@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Suraj Kumar Gupta — Portfolio
 
 A small, responsive static portfolio for GitHub and Cloudflare Pages. It uses plain HTML, CSS, and JavaScript; no framework, package installation, server runtime, or paid backend is required.
@@ -77,3 +78,6 @@ Do not manually point the apex DNS at `pages.dev` and assume setup is complete: 
 ## Content notes
 
 Education dates, skills, project summaries, and the student-performance model metrics were transcribed from the supplied resume. Repository URLs are the links embedded in that PDF. House Price Prediction was also named on the supplied public LinkedIn profile. The site does not include unverified weather prediction details or add projects/results that lack source evidence.
+=======
+# portfolio
+>>>>>>> 63aaa0f044d3ffafc451c545019d62b46d21ea8e
